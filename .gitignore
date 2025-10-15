@@ -1,0 +1,11 @@
+/vendor/
+#-------------------------
+# Environment Files
+#-------------------------
+.env
+
+composer.lock
+
+tailwindcss.exe
+
+form-preenchedor/
